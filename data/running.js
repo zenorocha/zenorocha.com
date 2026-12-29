@@ -1,8 +1,8 @@
 // Fallback used when the Strava credentials are missing or the API fails
 const stats = [
-  { label: 'Kilometers in 2026', value: '1,071' },
-  { label: 'Runs in 2026', value: '107' },
-  { label: 'Longest run', value: '25 km' },
+  { label: 'Kilometers in 2026', value: '1,432' },
+  { label: 'Runs in 2026', value: '142' },
+  { label: 'Longest run', value: '43 km' },
   { label: '10K race', value: '51:30' }
 ];
 

@@ -9,7 +9,7 @@ const stats = [
 const races = [
   {
     date: '2026-11-29',
-    title: '10K · Movida Aeroportos',
+    title: '10K · CWB Airport',
     url: 'https://www.strava.com/activities/21166122391'
   },
   {

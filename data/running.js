@@ -8,6 +8,11 @@ const stats = [
 
 const races = [
   {
+    date: '2026-11-15',
+    title: '42K · Curitiba Marathon',
+    url: 'https://www.strava.com/activities/20996987161'
+  },
+  {
     date: '2026-10-11',
     title: '10K · ParkShoppingBarigüi Race',
     url: 'https://www.strava.com/activities/20539316021'
